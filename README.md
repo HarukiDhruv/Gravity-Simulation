@@ -48,7 +48,7 @@ The initial idea for this project was inspired by the amazing visual explanation
 1.  Make sure you have [Python](https://www.python.org/downloads/) installed.
 2.  Clone this repository to your local machine:
     ```bash
-    git clone [https://github.com/HarukiDhruv/Gravity-Simulation.git](https://github.com/HarukiDhruv/Gravity-Simulation.git)
+    git clone https://github.com/HarukiDhruv/Gravity-Simulation.git
     ```
 3.  Navigate into the project directory:
     ```bash
@@ -58,11 +58,7 @@ The initial idea for this project was inspired by the amazing visual explanation
     ```bash
     pip install vpython
     ```
-5.  Run the main script:
-    ```bash
-    python main.py
-    ```
-    (Or whatever you named your Python file)
+5.  From the project directory, run the simulation’s Python script with the same Python environment where you installed VPython.
 
 ---
 ## How to Use
